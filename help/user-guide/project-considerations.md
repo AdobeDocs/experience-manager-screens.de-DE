@@ -111,7 +111,7 @@ Im folgenden Tutorial erfahren Sie mehr über die Inhaltsstrategie, E/A-Schichte
 
 ### Überlegungen zum Projektumfang
 
->[!VIDEO](https://video.tv.adobe.com/v/28380)
+>[!VIDEO](https://video.tv.adobe.com/v/3507223?captions=ger)
 
 *Erfahren Sie mehr über die Inhaltsstrategie, E/A-Schichten, Asset-Typen und Zielgruppensegmentierung. Erfahren Sie mehr über Dayparting, Anforderungen an den Geschäftsbetrieb und Überlegungen zur Site-Bereitschaft.*
 
