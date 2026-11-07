@@ -533,7 +533,7 @@ Die Poster-Komponente wird in einem Sequenzkanal verwendet. Das Startpaket für 
 
 Das folgende Video zeigt die fertige Komponente und wie sie einem Sequenzkanal hinzugefügt werden kann. Der Kanal wird dann einer Standortsanzeige hinzugefügt und letztendlich einem Screens-Player zugewiesen.
 
->[!VIDEO](https://video.tv.adobe.com/v/22414?quaity=9)
+>[!VIDEO](https://video.tv.adobe.com/v/3507020?captions=ger&quaity=9)
 
 ## Fertiger Code {#finished-code}
 

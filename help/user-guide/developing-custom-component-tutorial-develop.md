@@ -586,7 +586,7 @@ Der folgende Code stellt die Mindestanforderungen in der Datei `pom.xml` für di
 
 Das folgende Video zeigt die fertige Komponente und wie sie einem Sequenzkanal hinzugefügt werden kann. Der Kanal wird dann einer Standortsanzeige hinzugefügt und letztendlich einem Screens-Player zugewiesen.
 
->[!VIDEO](https://video.tv.adobe.com/v/22385?quaity=9)
+>[!VIDEO](https://video.tv.adobe.com/v/3507029?captions=ger&quaity=9)
 
 ## Weitere Hinweise zu benutzerdefinierten Komponenten, die andere Seiten oder Fragmente einbetten {#additional-considerations}
 

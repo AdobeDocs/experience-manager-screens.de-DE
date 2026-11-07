@@ -82,7 +82,7 @@ In diesem abschließenden Teil eines 5-teiligen Tutorials wird erläutert, wie d
 
 ### Projektüberlegungen
 
->[!VIDEO](https://video.tv.adobe.com/v/28383)
+>[!VIDEO](https://video.tv.adobe.com/v/3507266?captions=ger)
 
 *Erfahren Sie, wie sich Probleme mit Hardware, Software und Konnektivität beheben lassen. Erfahren Sie mehr zu Kostenschätzungen und Bedingungen für Vor-Ort-Support.*
 
