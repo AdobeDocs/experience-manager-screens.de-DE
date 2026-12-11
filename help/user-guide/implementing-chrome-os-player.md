@@ -1,5 +1,5 @@
 ---
-title: Implementieren des Chrome OS-Players
+title: Implementierung des Chrome OS-Players
 description: Erfahren Sie mehr über die Implementierung des Chrome OS-Players mithilfe der Chrome Management Console.
 contentOwner: jsyal
 content-type: reference
@@ -34,7 +34,7 @@ workflow-type: tm+mt
 source-wordcount: '936'
 ht-degree: 92%
 ---
-# Implementieren des Chrome OS-Players {#implementing-chrome-os-player}
+# Implementierung des Chrome OS-Players {#implementing-chrome-os-player}
 
 >[!IMPORTANT]
 >Dieser Inhalt gilt für AEM On-Premise/AMS (AEM 6.5LTS und AEM 6.5). Informationen zu AEM as a Cloud Service Screens-Inhalten finden Sie im [AEM as a Cloud Service-Handbuch](https://experienceleague.adobe.com/de/docs/experience-manager-cloud-service/content/screens-as-cloud-service/overview/introduction).
@@ -62,11 +62,11 @@ Sie können Ihrem Chrome-Player einen benutzerfreundlichen Gerätenamen zuweisen
 
 Gehen Sie wie folgt vor, um den Namen im Chrome-Player zu konfigurieren:
 
-1. Sie können optional zulassen, dass die für die Audio-Video-Integration zuständigen Personen oder IT-Admins die Asset-ID und den Speicherort als Teil der Unternehmensregistrierung festlegen.
+1. Sie können optional zulassen, dass Audio-Video-Integratoren oder IT-Admins die Asset-ID und den Speicherort als Teil der Unternehmensregistrierung festlegen.
 
    ![Bild](/help/user-guide/assets/chrome-device/chrome1.png)
 
-1. Wenn Sie das Gerät anmelden können, werden Ihnen die Optionen angezeigt.
+1. Ihnen werden die Optionen angezeigt, mit denen Sie das Gerät anmelden können.
 
    ![Bild](/help/user-guide/assets/chrome-device/chrome2.jpg)
 
@@ -75,7 +75,7 @@ Gehen Sie wie folgt vor, um den Namen im Chrome-Player zu konfigurieren:
    ![Bild](/help/user-guide/assets/chrome-device/chrome3.png)
 
    >[!NOTE]
-   >Chrome-Player müssen bei der Unternehmensregistrierung registriert sein und der Chrome-Player muss über die Chrome Management Console bereitgestellt werden. Andernfalls wird die Asset-ID leer zurückgegeben (z. B. Chrome als Erweiterung). Der Gerätename wird erst zum Zeitpunkt der Registrierung aufgezeichnet. Zukünftige Änderungen werden von Adobe Experience Manager (AEM) nicht übernommen.
+   >Chrome-Player müssen bei der Unternehmensregistrierung registriert sein und der Chrome-Player muss über die Chrome Management Console bereitgestellt werden. Andernfalls wird die Asset-ID leer zurückgegeben (z. B. Chrome als Erweiterung). Der Gerätename wird nur zum Zeitpunkt der Registrierung aufgezeichnet. Zukünftige Änderungen werden von Adobe Experience Manager (AEM) nicht übernommen.
 
 ### Aktivieren des Kiosk-Modus {#enabling-kiosk-mode}
 
@@ -117,7 +117,7 @@ Der AEM Screens-Player ist eine Kiosk-fähige Anwendung, die auch eine Fernkonfi
 
 Gehen Sie wie folgt vor, um verschiedene Player-Optionen zu konfigurieren:
 
-1. Melden Sie sich bei der Chrome Developer Console an.
+1. Melden Sie sich bei der Chrome Management Console an.
 1. Klicken Sie auf **Geräteverwaltung** > **Chrome Management** > **App-Verwaltung**. Der AEM Screens-Player wird in der Liste angezeigt.
 1. Klicken Sie auf die Anwendung **AEM Screens Player**.
 1. Klicken Sie auf **Kiosk-Einstellungen** und dann auf Ihr Unternehmen (*wenn eine Testumgebung verwendet wird*).
@@ -126,7 +126,7 @@ Gehen Sie wie folgt vor, um verschiedene Player-Optionen zu konfigurieren:
 
 >[!NOTE]
 >
->Starten Sie das Gerät, um die Richtlinienänderungen zu synchronisieren.
+>Starten Sie das Gerät neu, um die Richtlinienänderungen zu synchronisieren.
 
 #### Beispiel einer JSON-Richtliniendatei {#example-policy-json-file}
 
