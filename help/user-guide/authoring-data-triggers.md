@@ -67,7 +67,7 @@ Nachdem Sie die vorherigen Schritte durchgeführt haben, können Sie das Targeti
 
 ## Überblick über die Inhaltserstellung mit Datenauslösern {#author-targeting}
 
->[!VIDEO](https://video.tv.adobe.com/v/31921)
+>[!VIDEO](https://video.tv.adobe.com/v/3509816?captions=ger)
 
 ## Aktivieren von Targeting in einem AEM Screens-Kanal {#enabling-targeting}
 
